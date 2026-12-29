@@ -1,0 +1,21 @@
+{
+  "name": "briefready",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node check.mjs && node stress.mjs",
+    "build": "node build.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@fontsource-variable/space-grotesk": "^6.0.1",
+    "@fontsource/archivo-black": "^6.0.0",
+    "esbuild": "^0.28.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
